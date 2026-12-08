@@ -1,1 +1,2 @@
 trigger.txt text
+123456
